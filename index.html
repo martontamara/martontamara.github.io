@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio – Base structure for students (HTML & CSS)">
+  <title>Portfolio · Home</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<input type="checkbox" id="nav-toggle" hidden>
+<header class="site-header container">
+  <a class="logo" href="index.html" aria-label="Homepage">YourName</a>
+  <label for="nav-toggle" class="burger" aria-label="Open menu">☰</label>
+  <nav class="site-nav" aria-label="Main">
+    <a href="projects.html">Projects</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+<main class="container">
+
+<section class="hero">
+  <h1>Hi, I'm <span class="accent">YourName</span></h1>
+  <p>Front‑end developer focused on accessibility and UX.</p>
+  <p><a class="button" href="projects.html">View Projects</a></p>
+</section>
+
+<section aria-labelledby="featured-title">
+  <h2 id="featured-title">Featured</h2>
+  <div class="grid cards">
+    <article class="card">
+      <img src="assets/img/placeholder.jpg" alt="Thumbnail for Project A">
+      <h3>Project A</h3>
+      <p>Short summary of project A.</p>
+      <details>
+        <summary>View details</summary>
+        <p>Stack: HTML, CSS. Role: UI. Result: Responsive landing page.</p>
+      </details>
+      <a class="button" href="project-1.html">Open case</a>
+    </article>
+    <article class="card">
+      <img src="assets/img/placeholder.jpg" alt="Thumbnail for Project B">
+      <h3>Project B</h3>
+      <p>Short summary of project B.</p>
+      <details>
+        <summary>View details</summary>
+        <p>Stack: HTML, CSS. Role: Front‑end. Result: Static portfolio.</p>
+      </details>
+      <a class="button" href="project-1.html">Open case</a>
+    </article>
+  </div>
+</section>
+
+</main>
+<footer class="site-footer container">
+  <p>© 2025 YourName — Built with HTML & CSS</p>
+</footer>
+</body>
+</html>
